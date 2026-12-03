@@ -1,5 +1,12 @@
 # Opsgenie MCP Server
 
+> [!WARNING]
+> **This project is archived and no longer maintained.** Atlassian is ending Opsgenie support on
+> [April 5, 2027](https://support.atlassian.com/opsgenie/docs/support-coverage-after-migration/), and the Opsgenie REST API
+> stops working at the latest on that date. For alerts in Jira Service Management, use Atlassian's official
+> [Rovo MCP Server](https://developer.atlassian.com/cloud/rovo-mcp/guides/supported-tools/), which can list,
+> acknowledge, close and escalate alerts and also shows on-call information.
+
 [![npm version](https://badge.fury.io/js/opsgenie-mcp-server.svg)](https://badge.fury.io/js/opsgenie-mcp-server)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 [![smithery badge](https://smithery.ai/badge/@burakdirin/opsgenie-mcp-server)](https://smithery.ai/server/@burakdirin/opsgenie-mcp-server)
